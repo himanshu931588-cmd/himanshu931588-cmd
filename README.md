@@ -10,13 +10,22 @@ Email Me 👉 ✉️ **himanshu931588@gmail.com** For Collaboration/Project or A
 
 ## 🔗 I am a Content Creator. 😊😊
 
+## 🚀 Community — [IMPULZE](https://implulze.xyz)
+**IMPULZE** is a student-driven tech community built to bring together curious minds, passionate learners, and future innovators.
+
+We aim to create opportunities through tech events, hackathons, workshops, collaborative projects, and industry connections that help students explore, learn, build, and grow.
+
+**Our mission is simple:** *Connect. Create. Collaborate. Grow.*
+
+🌐 **Visit:** [https://implulze.xyz](https://implulze.xyz) — *Let's build something meaningful together!* ✨
+
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=himanshu931588-cmd&theme=radical&no-frame=false&no-bg=false&margin-w=4)
 
 ![](https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif)
 
 ## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/himanshu-mishra-2006jan) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/himanshu931588) [![Quora](https://img.shields.io/badge/Quora-%23B92B27.svg?logo=Quora&logoColor=white)](https://quora.com/profile/Himanshu-Mishra-2104) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/HimanshuMi32479) [![Codepen](https://img.shields.io/badge/Codepen-000000?logo=codepen&logoColor=white)](https://codepen.io/@qampukiy-the-scripter) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:himanshu931588@gmail.com) 
+[![IMPULZE](https://img.shields.io/badge/IMPULZE-06070A.svg?logo=googleearth&logoColor=white)](https://implulze.xyz) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/himanshu-mishra-2006jan) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/himanshu931588) [![Quora](https://img.shields.io/badge/Quora-%23B92B27.svg?logo=Quora&logoColor=white)](https://quora.com/profile/Himanshu-Mishra-2104) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/HimanshuMi32479) [![Codepen](https://img.shields.io/badge/Codepen-000000?logo=codepen&logoColor=white)](https://codepen.io/@qampukiy-the-scripter) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:himanshu931588@gmail.com) 
 <!-- Snake Game Repo View -->
 
 <div align="center">
