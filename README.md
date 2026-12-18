@@ -102,23 +102,28 @@ We create opportunities through **tech events**, **hackathons**, **workshops**, 
 
 ---
 
-## 📊 GitHub Telemetry & Trophies
+## 📊 GitHub Telemetry
+
+<table width="100%">
+<tr>
+<td width="50%" align="center">
+  <img width="100%" src="https://github-readme-stats.shion.dev/api?username=himanshu931588-cmd&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false&card_width=495" alt="GitHub Stats" />
+</td>
+<td width="50%" align="center">
+  <img width="100%" src="https://streak-stats.demolab.com/?user=himanshu931588-cmd&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+  <img width="100%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=himanshu931588-cmd&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false&layout=compact" alt="Top Languages" />
+</td>
+<td width="50%" align="center">
+  <img width="100%" src="https://github-contributor-stats.vercel.app/api?username=himanshu931588-cmd&limit=5&theme=tokyonight&combine_all_yearly_contributions=true" alt="Top Contributed Repos" />
+</td>
+</tr>
+</table>
 
 <div align="center">
-
-![](https://github-profile-trophy.vercel.app/?username=himanshu931588-cmd&theme=radical&no-frame=false&no-bg=false&margin-w=4)
-
-<br/>
-
-![](https://github-readme-stats.shion.dev/api?username=himanshu931588-cmd&theme=dark&hide_border=false&include_all_commits=true&count_private=false)
-![](https://streak-stats.demolab.com/?user=himanshu931588-cmd&theme=dark&hide_border=false)
-
-<br/>
-
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=himanshu931588-cmd&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
-![](https://github-contributor-stats.vercel.app/api?username=himanshu931588-cmd&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
-<br/>
 
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
 
