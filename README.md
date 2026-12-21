@@ -107,7 +107,7 @@ We create opportunities through **tech events**, **hackathons**, **workshops**, 
 <table width="100%">
 <tr>
 <td width="50%" align="center">
-  <img width="100%" src="https://github-readme-stats.shion.dev/api?username=himanshu931588-cmd&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false&card_width=495" alt="GitHub Stats" />
+  <img width="100%" src="https://github-stats-extended.vercel.app/api?username=himanshu931588-cmd&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false&card_width=495" alt="GitHub Stats" />
 </td>
 <td width="50%" align="center">
   <img width="100%" src="https://streak-stats.demolab.com/?user=himanshu931588-cmd&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
@@ -115,10 +115,10 @@ We create opportunities through **tech events**, **hackathons**, **workshops**, 
 </tr>
 <tr>
 <td width="50%" align="center">
-  <img width="100%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=himanshu931588-cmd&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false&layout=compact" alt="Top Languages" />
+  <img width="100%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=himanshu931588-cmd&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false&layout=compact&card_width=340&langs_count=8" alt="Top Languages" />
 </td>
 <td width="50%" align="center">
-  <img width="100%" src="https://github-contributor-stats.vercel.app/api?username=himanshu931588-cmd&limit=5&theme=tokyonight&combine_all_yearly_contributions=true" alt="Top Contributed Repos" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=himanshu931588-cmd&theme=tokyonight&utcOffset=5.5" alt="Productive Time" />
 </td>
 </tr>
 </table>
