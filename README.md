@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/avatar-animated.gif" width="175" alt="Himanshu Mishra" />
+<img src="./assets/avatar-animated.gif" width="210" alt="Himanshu Mishra" />
 
 # 💫 Hi, I'm Himanshu Mishra 👋
 
